@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Dhanushree M ✨</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: #663d55;
+    background: linear-gradient(
+        145deg,
+        #fff8fb,
+        #ffe8f1 48%,
+        #f4eaff
+    );
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow-x: hidden;
+}
+
+body:before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .25;
+    background-image: radial-gradient(#fff 1px, transparent 1px);
+    background-size: 22px 22px;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    padding: 22px 12px;
+    z-index: 2;
+    font: 13px Arial, sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a {
+    color: #8e5574;
+    text-decoration: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 22px 65px;
+    position: relative;
+}
+
+.hero-card {
+    max-width: 760px;
+}
+
+.eyebrow {
+    font: 12px Arial, sans-serif;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #bd6c91;
+}
+
+h1 {
+    font-size: clamp(48px, 10vw, 94px);
+    font-weight: 400;
+    line-height: .98;
+    margin: 22px 0;
+    color: #a64e78;
+}
+
+h1 em {
+    font-weight: 400;
+    color: #d67b9e;
+}
+
+.subtitle {
+    font-size: clamp(17px, 3vw, 22px);
+    line-height: 1.7;
+    max-width: 570px;
+    margin: 22px auto;
+    color: #81566e;
+}
+
+.flower {
+    font-size: 34px;
+    letter-spacing: 12px;
+    margin: 18px 0;
+}
+
+.pill {
+    display: inline-block;
+    border: 1px solid #e5a8c2;
+    border-radius: 40px;
+    padding: 13px 23px;
+    color: #9a5577;
+    text-decoration: none;
+    font: 12px Arial, sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: #ffffffa8;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 76px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-kicker {
+    text-align: center;
+    font: 11px Arial, sans-serif;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #c07899;
+}
+
+h2 {
+    text-align: center;
+    font-size: clamp(32px, 6vw, 48px);
+    font-weight: 400;
+    color: #a64e78;
+    margin: 12px 0 18px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 34px;
+    line-height: 1.8;
+    color: #81566e;
+}
+
+/* BIRTHDAY LETTER */
+
+.note {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #fffafcdd;
+    border: 1px solid #f0c7d8;
+    border-radius: 24px;
+    padding: 34px 30px;
+    box-shadow: 0 18px 50px #b76d8b17;
+    line-height: 1.9;
+    font-size: 18px;
+}
+
+.note .sign {
+    color: #b35e83;
+    font-style: italic;
+    text-align: right;
+    margin-top: 20px;
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 45px auto;
+    align-items: start;
+}
+
+.photo {
+    width: 100%;
+    margin: 0;
+    background: #fffdfd;
+    padding: 12px 12px 30px;
+    box-shadow: 0 12px 28px #9d55731c;
+    transform: rotate(var(--tilt));
+    transition: transform .3s ease;
+}
+
+.photo:hover {
+    transform: rotate(0deg) scale(1.03);
+}
+
+.princess-photo {
+    align-self: center;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    background: #fff;
+}
+
+.photo figcaption {
+    text-align: center;
+    font: 13px Arial, sans-serif;
+    color: #a66a86;
+    padding-top: 15px;
+}
+
+/* MUSIC PLAYER */
+
+.song-card {
+    max-width: 620px;
+    margin: 30px auto;
+    text-align: center;
+    background: linear-gradient(145deg, #fffafd, #fff0f6);
+    border: 1px solid #f0c7d8;
+    border-radius: 30px;
+    padding: 45px 25px;
+    box-shadow: 0 18px 45px #b76d8b20;
+}
+
+/* VINYL RECORD */
+
+.vinyl {
+    width: 145px;
+    height: 145px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background:
+        repeating-radial-gradient(
+            circle,
+            #a64e78 0px,
+            #a64e78 3px,
+            #b85f8c 4px,
+            #a64e78 7px
+        );
+    border: 9px solid #f6d4e2;
+    box-shadow: 0 10px 25px #a64e7830;
+    display: grid;
+    place-items: center;
+}
+
+.vinyl-center {
+    width: 48px;
+    height: 48px;
+    background: #ffe8f1;
+    border: 5px solid #d67b9e;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    color: #a64e78;
+}
+
+.vinyl.playing {
+    animation: spinVinyl 4s linear infinite;
+}
+
+@keyframes spinVinyl {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.song-card h3 {
+    font-size: 30px;
+    font-weight: 400;
+    color: #a64e78;
+    margin: 10px 0;
+}
+
+.artist {
+    color: #81566e;
+    font-size: 17px;
+}
+
+.song-message {
+    color: #987087;
+    font-size: 14px;
+    margin: 22px 0;
+}
+
+/* OUTLINED MUSIC BUTTON */
+
+.music-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 17px 30px;
+    min-width: 290px;
+
+    border: 1px solid #e5a8c2;
+    border-radius: 50px;
+
+    background: #ffffffa8;
+    color: #9a5577;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.music-button:hover {
+    background: #fff0f6;
+    border-color: #d67b9e;
+    transform: translateY(-2px);
+}
+
+.music-status {
+    font: 12px Arial, sans-serif;
+    color: #a87991;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 40px 15px 55px;
+    color: #a56b86;
+    font-size: 14px;
+}
+
+/* FLOATING DECORATIONS */
+
+.sparkle {
+    position: absolute;
+    color: #e4a0bb;
+    font-size: 23px;
+    animation: float 5s ease-in-out infinite;
+}
+
+.s1 {
+    left: 12%;
+    top: 28%;
+}
+
+.s2 {
+    right: 13%;
+    top: 35%;
+    animation-delay: 1s;
+}
+
+.s3 {
+    left: 20%;
+    bottom: 18%;
+    animation-delay: 2s;
+}
+
+.s4 {
+    right: 20%;
+    bottom: 16%;
+    animation-delay: 3s;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-16px) rotate(15deg);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:650px) {
+
+    nav {
+        gap: 15px;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        gap: 30px;
+    }
+
+    .note {
+        padding: 26px 21px;
+        font-size: 16px;
+    }
+
+    .song-card {
+        padding: 35px 15px;
+    }
+
+    .music-button {
+        min-width: 0;
+        width: 100%;
+        max-width: 310px;
+        padding: 16px 15px;
+        font-size: 11px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#letter">A little note</a>
+    <a href="#memories">Memories</a>
+    <a href="#song">Your song</a>
+</nav>
+
+<!-- HERO SECTION -->
+
+<header class="hero">
+
+    <span class="sparkle s1">✧</span>
+    <span class="sparkle s2">♡</span>
+    <span class="sparkle s3">✦</span>
+    <span class="sparkle s4">♡</span>
+
+    <div class="hero-card">
+
+        <div class="eyebrow">
+            A little birthday wonderland
+        </div>
+
+        <div class="flower">
+            ✿ ✧ ♡ ✧ ✿
+        </div>
+
+        <h1>
+            Happy Birthday,<br>
+            <em>Dhanushree M</em>
+        </h1>
+
+        <p class="subtitle">
+            May your day feel like a soft pink sky,
+            a favourite song, and all the little things
+            that make life beautiful.
+        </p>
+
+        <a class="pill" href="#letter">
+            Open your birthday surprise ↓
+        </a>
+
+    </div>
+</header>
+
+<!-- BIRTHDAY LETTER -->
+
+<section id="letter">
+
+    <div class="section-kicker">
+        A note just for you
+    </div>
+
+    <h2>Today is all yours 💗</h2>
+
+    <div class="note">
+
+        Dear Dhanushree,<br><br>
+
+        I hope this new chapter brings you the kind
+        of happiness that stays, the courage to chase
+        every dream, and countless reasons to smile.
+
+        May you always find magic in ordinary days
+        and love in the people around you.<br><br>
+
+        Keep shining in your own beautiful way.
+        You deserve a year filled with warm memories,
+        unexpected joys, and everything your heart
+        is wishing for.<br>
+
+        <div class="sign">
+            With lots of love, ♡
+        </div>
+
+    </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section id="memories">
+
+    <div class="section-kicker">
+        Little moments, forever memories
+    </div>
+
+    <h2>Your photo story</h2>
+
+    <p class="intro">
+        Three beautiful memories captured forever.
+        Every photograph tells a special story. ♡
+    </p>
+
+    <div class="gallery">
+
+        <figure class="photo" style="--tilt:-1.5deg">
+
+            <img
+                src="./IMG-20261206-WA0138.jpg"
+                alt="Dhanushree portrait"
+            >
+
+            <figcaption>
+                Beautiful memories ♡
+            </figcaption>
+
+        </figure>
+
+        <figure class="photo princess-photo" style="--tilt:0deg">
+
+            <img
+                src="./Lavender%20Birthday%20Portrait%20with%20Purple%20Elegance.png"
+                alt="Dhanushree in a lavender princess birthday gown"
+            >
+
+            <figcaption>
+                Birthday princess 💜
+            </figcaption>
+
+        </figure>
+
+        <figure class="photo" style="--tilt:1deg">
+
+            <img
+                src="./WhatsApp%20Image%202026-12-22%20at%2012.16.56%20PM.jpeg"
+                alt="School friends photograph"
+            >
+
+            <figcaption>
+                School-day memories ✨
+            </figcaption>
+
+        </figure>
+
+    </div>
+</section>
+
+<!-- MUSIC PLAYER -->
+
+<section id="song">
+
+    <div class="section-kicker">
+        A song for your day
+    </div>
+
+    <h2>Step into the daylight ☀️</h2>
+
+    <div class="song-card">
+
+        <div class="vinyl" id="vinyl">
+            <div class="vinyl-center">♡</div>
+        </div>
+
+        <h3>Daylight</h3>
+
+        <p class="artist">Taylor Swift</p>
+
+        <p class="song-message">
+            A little golden-hour soundtrack for your birthday.
+        </p>
+
+        <audio id="birthdayMusic" preload="none" loop>
+            <source
+                src="./Taylor%20Swift%20-%20Daylight%20(Official%20Audio).mp4"
+                type="audio/mp4"
+            >
+        </audio>
+
+        <button
+            class="music-button"
+            id="musicToggle"
+            type="button"
+        >
+            <span id="musicIcon">♫</span>
+            <span id="musicButtonText">Tap to Play Daylight</span>
+        </button>
+
+        <p id="musicStatus" class="music-status">
+            A little melody just for you ♡
+        </p>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    Made with ♡, pink skies & a little Taylor Swift magic
+    <br>
+    <span style="font-size:12px">
+        Happy Birthday, Dhanushree!
+    </span>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+const musicToggle = document.getElementById('musicToggle');
+const musicStatus = document.getElementById('musicStatus');
+const birthdayMusic = document.getElementById('birthdayMusic');
+
+const vinyl = document.getElementById('vinyl');
+const musicIcon = document.getElementById('musicIcon');
+const musicButtonText = document.getElementById('musicButtonText');
+
+musicToggle.addEventListener('click', async () => {
+
+    if (birthdayMusic.paused) {
+
+        musicStatus.textContent = 'Loading your song...';
+
+        try {
+
+            await birthdayMusic.play();
+
+            vinyl.classList.add('playing');
+
+            musicIcon.textContent = 'Ⅱ';
+            musicButtonText.textContent = 'Pause Daylight';
+
+            musicStatus.textContent =
+                'Now playing just for you ♡';
+
+        } catch (error) {
+
+            console.error('Audio error:', error);
+
+            musicStatus.textContent =
+                'Unable to play. Please check the music file.';
+
+        }
+
+    } else {
+
+        birthdayMusic.pause();
+
+        vinyl.classList.remove('playing');
+
+        musicIcon.textContent = '♫';
+        musicButtonText.textContent = 'Tap to Play Daylight';
+
+        musicStatus.textContent =
+            'A little melody just for you ♡';
+
+    }
+
+});
+
+birthdayMusic.addEventListener('error', () => {
+
+    musicStatus.textContent =
+        'Music file could not be loaded. Please check its location and format.';
+
+});
+
+</script>
+
+</body>
+</html>
