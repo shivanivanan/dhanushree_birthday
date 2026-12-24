@@ -303,22 +303,17 @@ h2 {
     align-items: center;
     justify-content: center;
     gap: 9px;
-
     padding: 17px 30px;
     min-width: 290px;
-
     border: 1px solid #e5a8c2;
     border-radius: 50px;
-
     background: #ffffffa8;
     color: #9a5577;
-
     font-family: Arial, sans-serif;
     font-size: 13px;
     font-weight: 400;
     letter-spacing: 2px;
     text-transform: uppercase;
-
     cursor: pointer;
     transition: all .3s ease;
 }
@@ -583,8 +578,8 @@ footer {
 
         <audio id="birthdayMusic" preload="none" loop>
             <source
-                src="./Taylor%20Swift%20-%20Daylight%20(Official%20Audio).mp4"
-                type="audio/mp4"
+                src="./Taylor%20Swift%20-%20Daylight%20(Official%20Audio).mp3"
+                type="audio/mpeg"
             >
         </audio>
 
@@ -624,6 +619,11 @@ const birthdayMusic = document.getElementById('birthdayMusic');
 const vinyl = document.getElementById('vinyl');
 const musicIcon = document.getElementById('musicIcon');
 const musicButtonText = document.getElementById('musicButtonText');
+
+birthdayMusic.addEventListener('error', () => {
+    musicStatus.textContent =
+        'Music file could not be loaded. Check the file name and location.';
+});
 
 musicToggle.addEventListener('click', async () => {
 
@@ -665,13 +665,6 @@ musicToggle.addEventListener('click', async () => {
             'A little melody just for you ♡';
 
     }
-
-});
-
-birthdayMusic.addEventListener('error', () => {
-
-    musicStatus.textContent =
-        'Music file could not be loaded. Please check its location and format.';
 
 });
 
